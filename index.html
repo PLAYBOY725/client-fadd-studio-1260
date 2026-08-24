@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FADD Studio | Luxury Architecture & Interior Design in Indiranagar, Bangalore</title>
+    <meta name="description" content="FADD Studio: Bangalore's premier luxury architecture and interior design firm. Bespoke end-to-end design solutions for high-end residential and enterprise projects.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif']
+                    },
+                    colors: {
+                        brand: { 500: '#1a1a1a', 600: '#D4AF37' } // Luxe Black & Gold
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-mesh { background: radial-gradient(circle at top right, #fdfbf7, #ffffff); }
+        .active-accordion .content { display: block; }
+        .active-accordion .chevron { transform: rotate(180deg); }
+    </style>
+</head>
+<body class="bg-[#FAFAFA] text-slate-800 antialiased">
+
+    <!-- Notification Bar -->
+    <div class="bg-brand-500 text-white text-xs md:text-sm py-2 px-4 text-center">
+        <span class="font-medium">Voted 4.9★ on Google Maps by 120+ satisfied clients.</span>
+        <a href="#contact" class="underline ml-4 hover:text-brand-600 transition">Book your bespoke consultation →</a>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-md z-50 border-b border-slate-100">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tighter text-brand-500">FADD<span class="text-brand-600">STUDIO</span></div>
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#services" class="hover:text-brand-600">Services</a>
+                <a href="#about" class="hover:text-brand-600">Philosophy</a>
+                <a href="#contact" class="hover:text-brand-600">Contact</a>
+            </div>
+            <a href="#booking" class="bg-brand-500 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-black transition">Book Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="gradient-mesh py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 bg-yellow-50 text-yellow-800 px-4 py-1.5 rounded-full text-xs font-bold border border-yellow-200 mb-6">
+                    ★ 4.9 RATED IN INDIRANAGAR
+                </div>
+                <h1 class="font-heading text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight mb-6">Redefining <br><span class="text-brand-600">Luxury Living</span> Spaces.</h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg">Bespoke architectural mastery and interior narratives tailored for Bangalore's most discerning homeowners. From concept to artisanal execution.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="bg-brand-500 text-white px-8 py-4 rounded-lg font-bold hover:shadow-xl transition">Request Quote</a>
+                    <a href="https://wa.me/919900291900?text=Hello FADD Studio, I want to inquire about your services." class="border border-slate-300 px-8 py-4 rounded-lg font-bold hover:bg-slate-50 transition">WhatsApp Us</a>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-2xl border border-slate-100">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-6 bg-slate-50 rounded-xl">
+                        <div class="text-3xl font-bold mb-1">120+</div>
+                        <div class="text-sm text-slate-500">Verified Projects</div>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl">
+                        <div class="text-3xl font-bold mb-1">24/7</div>
+                        <div class="text-sm text-slate-500">VIP Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-heading font-bold text-center mb-16">Signature Service Architecture</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[ {t: 'Consultation', d: 'Strategic design audit.'}, {t: 'Turnaround', d: 'Fast-track implementation.'}, {t: 'Enterprise', d: 'End-to-end commercial.'}, {t: 'VIP Care', d: '24/7 Dedicated Support.'} ].map(s => (
+                <div class="p-8 border border-slate-200 rounded-2xl hover:border-brand-600 transition group">
+                    <h3 class="font-bold text-xl mb-3">{s.t}</h3>
+                    <p class="text-slate-500 text-sm mb-6">{s.d}</p>
+                    <a href="#booking" class="text-brand-600 font-semibold group-hover:underline">Inquire →</a>
+                </div>
+            ))}
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="bg-slate-900 text-white py-24 px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-heading font-bold mb-4">Start Your Project</h2>
+            <p class="text-slate-400 mb-12">Submit your details and our senior architect will contact you within 24 hours.</p>
+            <div id="form-container">
+                <form id="quoteForm" class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Full Name" required class="w-full p-4 rounded-lg bg-slate-800 border-none outline-none focus:ring-2 focus:ring-brand-600">
+                    <input type="email" placeholder="Email Address" required class="w-full p-4 rounded-lg bg-slate-800 border-none outline-none focus:ring-2 focus:ring-brand-600">
+                    <input type="tel" placeholder="Phone Number" required class="w-full p-4 rounded-lg bg-slate-800 border-none outline-none focus:ring-2 focus:ring-brand-600">
+                    <select class="w-full p-4 rounded-lg bg-slate-800 border-none outline-none">
+                        <option>Residential Interior</option>
+                        <option>Architectural Planning</option>
+                        <option>Corporate Office</option>
+                    </select>
+                    <button type="submit" class="col-span-full bg-brand-600 py-4 rounded-lg font-bold hover:bg-yellow-500 transition">Submit Request</button>
+                </form>
+                <div id="successMsg" class="hidden mt-8 p-6 bg-green-900 border border-green-700 text-green-100 rounded-lg text-center">
+                    Thank you! Your inquiry has been received. Our team will reach out shortly.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 max-w-3xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12">Common Questions</h2>
+        <div class="space-y-4">
+            <div class="accordion border-b border-slate-200">
+                <button onclick="toggle(this)" class="w-full flex justify-between py-6 font-bold">What is your design process? <span class="chevron">▼</span></button>
+                <div class="content hidden pb-6 text-slate-600">We begin with a strategic consultation, followed by conceptual 3D renders, precise procurement, and white-glove installation.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12 text-center">
+        <p class="text-slate-500 text-sm">© 2024 FADD Studio. Indiranagar, Bangalore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919900291900?text=Hello FADD Studio, I want to inquire about your services." class="fixed bottom-8 right-8 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script>
+        function toggle(el) {
+            const parent = el.parentElement;
+            parent.classList.toggle('active-accordion');
+        }
+
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
